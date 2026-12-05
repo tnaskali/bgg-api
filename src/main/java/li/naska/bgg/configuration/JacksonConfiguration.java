@@ -74,7 +74,8 @@ public class JacksonConfiguration {
     private static final String JACKSON_MODEL_PACKAGE = "li.naska.bgg.repository.model";
 
     private static final String[] JACKSON_CLASSES = {
-      "com.fasterxml.jackson.databind.ext.CoreXMLSerializers"
+      "tools.jackson.databind.ext.CoreXMLDeserializers",
+      "tools.jackson.databind.ext.XMLGregorianCalendarSerializer"
     };
 
     @Override
